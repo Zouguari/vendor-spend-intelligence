@@ -5,7 +5,9 @@
   "description": "Vendor Spend Intelligence CAP service",
   "main": "index.js",
   "scripts": {
-    "start": "cds-serve"
+    "start": "cds-serve",
+    "demo": "cds-serve all --with-mocks --in-memory",
+    "sandbox": "cds-serve all --profile sandbox --in-memory"
   },
   "dependencies": {
     "@cap-js-community/odata-v2-adapter": "^1.16.1",
@@ -23,12 +25,19 @@
       "API_BUSINESS_PARTNER": {
         "kind": "odata-v2",
         "model": "srv/external/API_BUSINESS_PARTNER",
-        "csrf": true,
-        "credentials": {
-          "url": "https://my413615-api.s4hana.cloud.sap/sap/opu/odata/sap/API_BUSINESS_PARTNER",
-          "authentication": "BasicAuthentication",
-          "username": "{env:S4H_USERNAME}",
-          "password": "{env:S4H_PASSWORD}"
+        "[sandbox]": {
+          "credentials": {
+            "url": "https://sandbox.api.sap.com/s4hanacloud/sap/opu/odata/sap/API_BUSINESS_PARTNER"
+          }
+        },
+        "[s4]": {
+          "csrf": true,
+          "credentials": {
+            "url": "https://my413615-api.s4hana.cloud.sap/sap/opu/odata/sap/API_BUSINESS_PARTNER",
+            "authentication": "BasicAuthentication",
+            "username": "{env:S4H_USERNAME}",
+            "password": "{env:S4H_PASSWORD}"
+          }
         }
       }
     }

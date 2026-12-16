@@ -30,7 +30,7 @@ module.exports = cds.service.impl(async function () {
       query.where(req.query.SELECT.where);
     } else if (searchParam) {
       const cleanParam = searchParam.replace(/'/g, "''");
-      query.where(`contains(SupplierName, '${cleanParam}') or Supplier = '${cleanParam}'`);
+      query.where(`contains(tolower(SupplierName), '${cleanParam.toLowerCase()}') or Supplier = '${cleanParam}'`);
     }
 
     query.limit(limit);

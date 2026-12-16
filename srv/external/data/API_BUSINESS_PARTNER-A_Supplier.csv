@@ -1,0 +1,17 @@
+Supplier;SupplierName;SupplierFullName;CreatedByUser;CreationDate;PurchasingIsBlocked;PostingIsBlocked;PaymentIsBlockedForSupplier;SupplierAccountGroup;VATRegistration;Industry
+1000010;Muller Industrietechnik GmbH;Muller Industrietechnik GmbH;MASTERDATA01;2024-03-12;false;false;false;SUPL;DE811234567;IND1
+1000011;Mueller Industrie-Technik GmbH;Mueller Industrie-Technik GmbH;BUYER_FR;2025-06-02;false;false;false;SUPL;DE811234567;IND1
+1000020;Atlas Office Supplies SARL;Atlas Office Supplies SARL;MASTERDATA01;2023-11-20;false;false;false;SUPL;FR40123456789;OFFC
+1000021;ATLAS OFFICE SUPPLY S.A.R.L.;ATLAS OFFICE SUPPLY S.A.R.L.;BUYER_MA;2025-09-14;false;false;false;SUPL;FR40123456789;OFFC
+1000030;Global Logistics Ltd;Global Logistics Ltd;MASTERDATA02;2022-05-08;false;false;false;SUPL;GB123456789;LOGI
+1000031;Global Logistic Limited;Global Logistic Limited;BUYER_UK;2026-01-19;false;false;false;SUPL;GB123456789;LOGI
+1000040;Nordic Steel AB;Nordic Steel AB;MASTERDATA01;2021-09-30;true;false;false;SUPL;SE556677889901;METL
+1000041;Iberia Packaging SL;Iberia Packaging SL;MASTERDATA02;2024-07-15;true;true;true;SUPL;ESB12345678;PACK
+1000042;Rhine Chemicals AG;Rhine Chemicals AG;MASTERDATA01;2023-02-01;false;false;true;SUPL;DE298765432;CHEM
+1000050;Casablanca IT Services;Casablanca IT Services;MASTERDATA03;2024-10-03;false;false;false;SUPL;MA00112233;ITSV
+1000051;Sahara Energy Solutions;Sahara Energy Solutions;MASTERDATA03;2025-01-22;false;false;false;SUPL;MA00445566;ENRG
+1000060;Alpine Precision Tools;Alpine Precision Tools;MASTERDATA02;2022-12-12;false;false;false;SUPL;CHE123456789;TOOL
+1000061;Lyon Electronique SAS;Lyon Electronique SAS;MASTERDATA01;2023-06-18;false;false;false;SUPL;FR55998877665;ELEC
+1000062;Milano Textile SpA;Milano Textile SpA;MASTERDATA02;2024-04-09;false;true;false;SUPL;IT01234567890;TEXT
+1000070;Benelux Freight BV;Benelux Freight BV;MASTERDATA01;2021-03-25;false;false;false;SUPL;NL123456789B01;LOGI
+1000071;Atlantic Food Ingredients;Atlantic Food Ingredients;MASTERDATA03;2025-11-05;false;false;false;SUPL;PT509876543;FOOD

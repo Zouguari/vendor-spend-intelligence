@@ -120,6 +120,14 @@ Access the dashboard at `http://localhost:4004/dashboard/index.html`.
 
 ---
 
+## Run locally (demo mode)
+
+- `npm run demo` — CAP mocks `API_BUSINESS_PARTNER` with sample data in `srv/external/data` (no SAP system needed). Set `GROQ_API_KEY` in `.env` to enable AI duplicate detection.
+- `npm run sandbox` — Connects to the SAP Business Accelerator Hub sandbox (configure your `APIKey` header under `[sandbox]` in a git-ignored `.cdsrc-private.json`).
+- `cds watch --profile s4` — Connects to a real SAP S/4HANA Cloud system via Communication Arrangement (`S4H_USERNAME` / `S4H_PASSWORD`).
+
+---
+
 ## What This Project Demonstrates
 
 - **SAP S/4HANA Cloud Integration**: Consumption of standard SAP OData V2 APIs using SAP Cloud SDK.

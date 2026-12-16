@@ -1,0 +1,5 @@
+BusinessPartner;BusinessPartnerCategory;BusinessPartnerFullName;BusinessPartnerGrouping;BusinessPartnerName;CreatedByUser;CreationDate;OrganizationBPName1;Supplier;Customer
+1000010;2;Muller Industrietechnik GmbH;BPEE;Muller Industrietechnik GmbH;MASTERDATA01;2024-03-12;Muller Industrietechnik GmbH;1000010;
+1000011;2;Mueller Industrie-Technik GmbH;BPEE;Mueller Industrie-Technik GmbH;BUYER_FR;2025-06-02;Mueller Industrie-Technik GmbH;1000011;
+1000040;2;Nordic Steel AB;BPEE;Nordic Steel AB;MASTERDATA01;2021-09-30;Nordic Steel AB;1000040;
+1000041;2;Iberia Packaging SL;BPEE;Iberia Packaging SL;MASTERDATA02;2024-07-15;Iberia Packaging SL;1000041;
